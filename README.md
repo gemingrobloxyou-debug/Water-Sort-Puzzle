@@ -1,2 +1,20 @@
-# Water-Sort-Puzzle
-I am an independent game developer building a Water Sort Puzzle game using HTML, CSS, and JavaScript. I aim to create professional games with realistic visuals, animations, and sound effects.
+Water Sort Puzzle
+
+A fun and relaxing mobile-friendly puzzle game built with HTML, CSS, and JavaScript.
+
+Features
+
+- 60 challenging levels
+- Colorful water sorting gameplay
+- Smooth bottle animations
+- Undo, Restart, and Hint
+- Coins and rewards
+- Mobile-friendly design
+
+Play Online
+
+https://gemingrobloxyou-debug.github.io/Water-Sort-Puzzle/
+
+Developer
+
+Independent Game Developer
